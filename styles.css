@@ -37,9 +37,11 @@ button { font: inherit; }
 .wordmark { display: inline-flex; width: 64px; height: 64px; align-items: center; }
 .wordmark img { display: block; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
 .main-nav { display: flex; align-items: center; gap: clamp(22px, 3.4vw, 52px); color: var(--paper); font-size: 11px; font-weight: 700; }
-.main-nav a:not(.nav-cta):hover, .text-link:hover, .back-top:hover { color: var(--lemon); }
+.main-nav a:not(.nav-cta):hover, .back-top:hover { color: var(--lemon); }
+.text-link:hover { color: var(--orange); }
 .nav-cta { display: inline-flex; min-height: 40px; align-items: center; gap: 12px; padding: 0 15px; border: 1px solid var(--lemon); background: var(--lemon); color: var(--ink); font-size: 9px; letter-spacing: .6px; transition: background .2s, color .2s; }
 .nav-cta:hover { background: transparent; color: var(--lemon); }
+.menu-toggle { display: none; }
 
 .hero { position: relative; display: flex; min-height: min(690px, 78vw); min-height: min(690px, 78svh); align-items: flex-end; overflow: hidden; background: #100e0b; color: white; }
 .hero::after { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(16, 14, 11, .92) 0%, rgba(16, 14, 11, .78) 28%, rgba(16, 14, 11, .36) 58%, rgba(16, 14, 11, .08) 100%), linear-gradient(0deg, rgba(14, 14, 13, .62), transparent 52%); content: ""; }
@@ -59,10 +61,10 @@ button { font: inherit; }
 .hero-caption { position: absolute; z-index: 1; right: 6%; bottom: 24px; left: 6%; display: flex; justify-content: space-between; color: rgba(255,255,255,.74); font-size: 8px; font-weight: 600; letter-spacing: 1px; }
 
 .section-wrap { padding-right: 10%; padding-left: 10%; }
-.dates { display: grid; grid-template-columns: .8fr 1.2fr; column-gap: 8%; padding-top: 85px; padding-bottom: 75px; }
+.dates { display: block !important; padding-top: 58px; padding-bottom: 55px; }
 .section-heading h2, .show-copy h2, .booking h2 { margin: 0; font-family: var(--display); font-size: clamp(48px, 7vw, 82px); font-weight: 800; line-height: .84; }
 .heading-mark { color: var(--orange); }
-.dates-panel { padding-top: 8px; }
+.dates-panel { display: block; width: 100% !important; max-width: 100%; margin-top: 28px; padding-top: 0; }
 .dates-note { margin: 0 0 15px; color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: 1.2px; }
 .dates-message { margin: 0 0 24px; font-family: var(--display); font-size: clamp(30px, 4vw, 46px); font-weight: 700; line-height: .98; }
 .dates-message span { color: var(--muted); }
@@ -216,7 +218,7 @@ button { font: inherit; }
   .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
   .main-nav { position: absolute; top: 100%; right: 0; left: 0; display: none; align-items: stretch; gap: 0; padding: 7px 6% 20px; border-top: 1px solid rgba(255, 252, 191, .18); background: var(--ink); color: var(--paper); }
   .main-nav.is-open { display: flex; flex-direction: column; }
-  .main-nav > a:not(.nav-cta) { padding: 13px 0; border-bottom: 1px solid var(--line); }
+  .main-nav > a:not(.nav-cta) { padding: 13px 0; border-bottom: 1px solid rgba(255, 252, 191, .18); }
   .nav-cta { justify-content: space-between; margin-top: 14px; }
   .hero { min-height: 620px; min-height: 76svh; }
   .hero-image { object-position: 58% center; }
@@ -227,10 +229,13 @@ button { font: inherit; }
   .hero-caption { right: 6%; bottom: 17px; left: 6%; font-size: 7px; }
   .hero-caption span:last-child { display: none; }
   .section-wrap { padding-right: 7%; padding-left: 7%; }
-  .dates { grid-template-columns: 1fr; row-gap: 28px; padding-top: 58px; padding-bottom: 55px; }
-  .dates-panel { padding-top: 0; }
-  .date-row { grid-template-columns: 68px minmax(0, 1fr); }
-  .date-ticket { grid-column: 2; justify-self: start; }
+  .dates { display: block !important; padding-top: 58px; padding-bottom: 55px; }
+  .dates-panel { display: block; width: 100% !important; max-width: 100%; margin-top: 28px; padding-top: 0; }
+  .date-row { grid-template-columns: 64px minmax(0, 1fr); gap: 8px 12px; padding: 11px 0; }
+  .date-day { font-size: 20px; }
+  .date-details strong { font-size: 15px; }
+  .date-details span { font-size: 9px; }
+  .date-ticket { grid-column: 2; justify-self: start; min-height: 32px; }
   .show { grid-template-columns: 1fr; }
   .show-photo { min-height: 58vw; }
   .show-copy { padding: 53px 8% 60px; }
