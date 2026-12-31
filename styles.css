@@ -8,6 +8,8 @@
   --line: rgba(20, 5, 0, 0.18);
   --display: "Barlow Condensed", Impact, sans-serif;
   --body: "DM Sans", sans-serif;
+  --logo-serif: "Cormorant Garamond", Georgia, serif;
+  --logo-script: "Allura", cursive;
 }
 
 * { box-sizing: border-box; }
@@ -46,8 +48,10 @@ button { font: inherit; }
 .hero-content { position: relative; z-index: 1; width: min(1200px, 88%); margin: 0 auto; padding: 80px 0 90px; }
 .eyebrow { margin: 0 0 16px; font-size: 9px; font-weight: 700; letter-spacing: 1.4px; }
 .hero .eyebrow { display: flex; align-items: center; gap: 9px; }
-.hero h1 { margin: 0 0 20px; font-family: var(--display); font-size: clamp(76px, 12.5vw, 174px); font-weight: 900; line-height: .76; letter-spacing: 0; }
-.hero h1 span { color: var(--lemon); }
+.hero h1 { margin: 0 0 20px; font-size: clamp(76px, 10.5vw, 150px); font-weight: 700; line-height: .72; letter-spacing: 0; text-shadow: 0 3px 18px rgba(20, 5, 0, .35); }
+.hero h1 span { display: block; }
+.hero h1 .hero-name { color: var(--lemon); font-family: var(--logo-serif); font-size: 1em; font-weight: 700; letter-spacing: .01em; }
+.hero h1 .hero-script { margin-top: -.02em; color: var(--lemon); font-family: var(--logo-script); font-size: .82em; font-weight: 400; line-height: .72; transform: rotate(-4deg); transform-origin: center; }
 .hero-bottom { display: flex; max-width: 700px; align-items: flex-end; justify-content: space-between; }
 .hero-copy { margin: 12px 0 0; font-size: clamp(14px, 1.6vw, 18px); font-weight: 500; line-height: 1.55; }
 .round-link { display: grid; width: 47px; height: 47px; place-items: center; border: 1px solid rgba(255,255,255,.7); border-radius: 50%; font-size: 21px; transition: color .2s, background .2s; }
