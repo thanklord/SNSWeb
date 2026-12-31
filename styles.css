@@ -180,6 +180,16 @@ button { font: inherit; }
 .footer-brand-icon { width: 18px; height: 18px; fill: currentColor; }
 .footer-links a { display: inline-flex; align-items: center; }
 
+.contact-form { display: grid; grid-template-columns: 1fr; gap: 24px; padding: 28px 20px; background: var(--orange); color: #fff9ee; }
+.contact-form-heading h2 { margin: 0; font-family: var(--display); font-size: clamp(48px, 6vw, 74px); line-height: .82; }
+.contact-form-heading h2 span { color: var(--lemon); font-family: var(--logo-script); font-size: .75em; font-weight: 400; }
+.contact-form-fields { display: grid; gap: 14px; }
+.contact-form-fields label { display: grid; gap: 7px; font-size: 8px; font-weight: 700; letter-spacing: .7px; }
+.contact-form-fields input, .contact-form-fields select, .contact-form-fields textarea { width: 100%; min-height: 43px; border: 1px solid rgba(255,255,255,.55); border-radius: 0; background: rgba(20,5,0,.22); color: #fffaf0; padding: 10px 11px; font: 12px var(--body); outline: none; }
+.contact-form-fields textarea { resize: vertical; }
+.contact-form-fields input:focus, .contact-form-fields select:focus, .contact-form-fields textarea:focus { border-color: var(--lemon); box-shadow: 0 0 0 1px var(--lemon); }
+.contact-form-fields option { background: var(--ink); }
+
 @media (min-width: 1440px) {
   .hero-content { width: min(1200px, 82%); }
 }
@@ -239,6 +249,10 @@ button { font: inherit; }
   .contact-page { padding: 58px 7%; }
   .contact-card { grid-template-columns: 48px minmax(0, 1fr) auto; gap: 12px; padding: 16px 12px; }
   .brand-icon { width: 36px; height: 36px; }
+}
+
+@media (min-width: 761px) {
+  .contact-form { grid-template-columns: .7fr 1.3fr; gap: 38px; padding: 42px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
