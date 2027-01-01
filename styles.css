@@ -203,6 +203,7 @@ button { font: inherit; }
 .contact-form-fields textarea { resize: vertical; }
 .contact-form-fields input:focus, .contact-form-fields select:focus, .contact-form-fields textarea:focus { border-color: var(--lemon); box-shadow: 0 0 0 1px var(--lemon); }
 .contact-form-fields option { background: var(--ink); }
+.form-honey { position: absolute !important; left: -9999px !important; width: 1px !important; height: 1px !important; }
 
 @media (min-width: 1440px) {
   .hero-content { width: min(1200px, 82%); }
